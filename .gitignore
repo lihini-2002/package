@@ -1,0 +1,4 @@
+# Local probe output — not committed
+trace/
+env-probe-trace.tgz
+node_modules/
